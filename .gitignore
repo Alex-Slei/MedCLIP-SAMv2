@@ -7,3 +7,4 @@ saliency_map_outputs/
 coarse_outputs/
 sam_outputs/
 __pycache__/
+outputs
