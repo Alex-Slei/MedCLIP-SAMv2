@@ -1,0 +1,6 @@
+method,prompt,val_DSC,test_DSC,test_NSD,test_IoU,test_misses
+Baseline: authors' per-image prompts,"(one per image, includes diagnosis)",,82.27,86.56,72.76,1.0
+Best prompt chosen on validation,growth in the breast,21.03,75.26,79.3,66.46,7.0
+A01 'breast tumor' (paper's P0),breast tumor,15.73,64.2,67.6,56.09,17.0
+Average of all 81 prompts,,11.36,62.12,65.71,53.89,17.19
+Worst prompt on test,breast abnormality,12.28,50.42,53.4,43.7,26.0

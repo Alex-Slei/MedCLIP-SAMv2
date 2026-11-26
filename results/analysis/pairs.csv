@@ -1,0 +1,17 @@
+split,change,from,to,mean_change,n_better,n_worse
+val,add 'in an image',A,C,0.09,5,4
+val,add 'ultrasound' (phrase),C,D,-3.96,0,9
+val,add 'ultrasound' (sentence),E,F,-4.28,1,8
+val,'ultrasound' -> 'sonographic',F,H,0.16,4,5
+val,word order (short),A,B,-2.07,2,7
+val,word order (ultrasound sentence),F,G,-0.15,5,4
+val,phrase -> full sentence,B,E,1.73,7,2
+val,'tumor' -> 'tumour',tumor,tumour,-2.73,1,8
+test,add 'in an image',A,C,4.2,9,0
+test,add 'ultrasound' (phrase),C,D,-6.94,0,9
+test,add 'ultrasound' (sentence),E,F,-7.04,0,9
+test,'ultrasound' -> 'sonographic',F,H,-2.38,2,7
+test,word order (short),A,B,-0.36,5,4
+test,word order (ultrasound sentence),F,G,1.5,6,3
+test,phrase -> full sentence,B,E,3.47,7,2
+test,'tumor' -> 'tumour',tumor,tumour,-2.12,1,8

@@ -1,0 +1,3 @@
+split,mean_DSC,std_across_prompts,best_prompt,best_DSC,worst_prompt,worst_DSC,range,fewest_misses,most_misses
+val,11.36,3.28,B06,21.03,H09,6.01,15.02,21,32
+test,62.12,5.21,B06,75.26,A09,50.42,24.84,6,31

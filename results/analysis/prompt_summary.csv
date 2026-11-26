@@ -1,0 +1,163 @@
+split,prompt_id,batch,target_term,prompt,DSC,DSC_std,NSD,IoU,misses
+test,A01,A,tumor,breast tumor,64.2,35.58,67.6,56.09,17
+test,A02,A,tumour,breast tumour,62.83,36.72,66.23,55.02,19
+test,A03,A,lesion,breast lesion,59.69,37.66,63.03,51.93,21
+test,A04,A,mass,breast mass,64.07,34.83,67.66,55.6,13
+test,A05,A,lump,breast lump,66.09,34.57,69.6,57.8,15
+test,A06,A,growth,breast growth,73.49,29.89,77.38,64.93,8
+test,A07,A,nodule,breast nodule,63.47,35.72,67.09,55.26,15
+test,A08,A,neoplasm,breast neoplasm,65.18,35.82,68.72,57.29,15
+test,A09,A,abnormality,breast abnormality,50.42,40.37,53.4,43.7,26
+test,B01,B,tumor,tumor in the breast,67.52,34.8,71.11,59.62,15
+test,B02,B,tumour,tumour in the breast,57.15,39.36,60.33,49.97,27
+test,B03,B,lesion,lesion in the breast,61.1,37.01,64.53,53.25,19
+test,B04,B,mass,mass in the breast,60.29,37.74,63.75,52.6,19
+test,B05,B,lump,lump in the breast,67.64,33.9,71.2,59.27,16
+test,B06,B,growth,growth in the breast,75.26,27.93,79.3,66.46,7
+test,B07,B,nodule,nodule in the breast,61.08,38.1,64.42,53.72,22
+test,B08,B,neoplasm,neoplasm in the breast,61.47,38.68,64.87,54.42,22
+test,B09,B,abnormality,abnormality in the breast,54.7,39.25,57.87,47.45,26
+test,C01,C,tumor,breast tumor in an image,70.17,29.23,73.99,60.64,6
+test,C02,C,tumour,breast tumour in an image,68.7,30.7,72.59,59.39,7
+test,C03,C,lesion,breast lesion in an image,67.87,32.47,71.61,59.09,12
+test,C04,C,mass,breast mass in an image,67.06,32.78,70.72,58.25,11
+test,C05,C,lump,breast lump in an image,67.64,34.16,71.2,59.49,16
+test,C06,C,growth,breast growth in an image,73.64,28.28,77.48,64.48,8
+test,C07,C,nodule,breast nodule in an image,65.87,35.01,69.54,57.75,17
+test,C08,C,neoplasm,breast neoplasm in an image,69.03,31.83,72.66,60.24,10
+test,C09,C,abnormality,breast abnormality in an image,57.23,38.68,60.42,49.85,21
+test,D01,D,tumor,breast tumor in an ultrasound image,61.82,35.81,65.45,53.4,16
+test,D02,D,tumour,breast tumour in an ultrasound image,60.95,35.79,64.5,52.35,17
+test,D03,D,lesion,breast lesion in an ultrasound image,59.24,37.29,62.71,51.23,20
+test,D04,D,mass,breast mass in an ultrasound image,59.15,36.73,62.73,50.85,18
+test,D05,D,lump,breast lump in an ultrasound image,64.07,36.02,67.67,56.08,19
+test,D06,D,growth,breast growth in an ultrasound image,65.68,33.21,69.34,56.74,12
+test,D07,D,nodule,breast nodule in an ultrasound image,61.3,37.0,64.89,53.34,19
+test,D08,D,neoplasm,breast neoplasm in an ultrasound image,60.01,37.48,63.51,52.17,19
+test,D09,D,abnormality,breast abnormality in an ultrasound image,52.56,40.1,55.67,45.66,29
+test,E01,E,tumor,An image showing a tumor in the breast.,67.76,32.28,71.58,58.83,9
+test,E02,E,tumour,An image showing a tumour in the breast.,63.93,33.89,67.54,55.01,14
+test,E03,E,lesion,An image showing a lesion in the breast.,65.56,34.45,69.17,57.15,13
+test,E04,E,mass,An image showing a mass in the breast.,64.24,35.44,67.81,55.99,14
+test,E05,E,lump,An image showing a lump in the breast.,67.61,32.65,71.28,58.77,12
+test,E06,E,growth,An image showing a growth in the breast.,72.18,30.4,76.14,63.44,9
+test,E07,E,nodule,An image showing a nodule in the breast.,65.9,35.08,69.55,57.86,14
+test,E08,E,neoplasm,An image showing a neoplasm in the breast.,70.44,31.72,74.19,61.89,10
+test,E09,E,abnormality,An image showing an abnormality in the breast.,59.82,38.16,63.16,52.37,21
+test,F01,F,tumor,An ultrasound image showing a tumor in the breast.,57.56,36.33,61.2,48.9,17
+test,F02,F,tumour,An ultrasound image showing a tumour in the breast.,57.28,36.59,60.86,48.7,19
+test,F03,F,lesion,An ultrasound image showing a lesion in the breast.,60.78,36.17,64.52,52.38,18
+test,F04,F,mass,An ultrasound image showing a mass in the breast.,59.12,36.3,62.73,50.53,18
+test,F05,F,lump,An ultrasound image showing a lump in the breast.,57.57,39.1,61.05,50.26,23
+test,F06,F,growth,An ultrasound image showing a growth in the breast.,62.83,34.16,66.55,53.72,14
+test,F07,F,nodule,An ultrasound image showing a nodule in the breast.,58.6,37.55,62.19,50.6,21
+test,F08,F,neoplasm,An ultrasound image showing a neoplasm in the breast.,64.91,34.26,68.79,56.27,14
+test,F09,F,abnormality,An ultrasound image showing an abnormality in the breast.,55.44,40.46,58.86,48.78,25
+test,G01,G,tumor,An ultrasound image showing a breast tumor.,62.94,33.96,66.76,53.76,15
+test,G02,G,tumour,An ultrasound image showing a breast tumour.,61.2,34.54,64.92,52.08,16
+test,G03,G,lesion,An ultrasound image showing a breast lesion.,61.57,35.61,65.23,52.99,17
+test,G04,G,mass,An ultrasound image showing a breast mass.,58.28,36.62,61.88,49.82,19
+test,G05,G,lump,An ultrasound image showing a breast lump.,63.88,35.41,67.54,55.54,18
+test,G06,G,growth,An ultrasound image showing a breast growth.,60.5,35.28,64.09,51.6,17
+test,G07,G,nodule,An ultrasound image showing a breast nodule.,60.75,36.62,64.43,52.51,18
+test,G08,G,neoplasm,An ultrasound image showing a breast neoplasm.,61.57,35.68,65.34,53.04,15
+test,G09,G,abnormality,An ultrasound image showing a breast abnormality.,56.86,38.86,60.22,49.46,21
+test,H01,H,tumor,A sonographic image showing a tumor in the breast.,53.08,38.49,56.43,45.21,24
+test,H02,H,tumour,A sonographic image showing a tumour in the breast.,52.98,39.63,56.28,45.68,25
+test,H03,H,lesion,A sonographic image showing a lesion in the breast.,56.61,37.51,60.26,48.44,21
+test,H04,H,mass,A sonographic image showing a mass in the breast.,55.98,37.93,59.52,47.94,23
+test,H05,H,lump,A sonographic image showing a lump in the breast.,55.94,38.67,59.34,48.28,25
+test,H06,H,growth,A sonographic image showing a growth in the breast.,65.0,33.35,68.93,55.84,13
+test,H07,H,nodule,A sonographic image showing a nodule in the breast.,55.75,38.52,59.21,48.08,23
+test,H08,H,neoplasm,A sonographic image showing a neoplasm in the breast.,65.43,33.3,69.36,56.43,13
+test,H09,H,abnormality,A sonographic image showing an abnormality in the breast.,51.86,41.1,54.95,45.42,31
+test,I01,I,tumor,A tumor in the breast is visible on ultrasound.,57.36,37.0,60.91,48.98,18
+test,I02,I,tumour,A tumour in the breast is visible on ultrasound.,58.32,36.5,61.84,49.79,19
+test,I03,I,lesion,A lesion in the breast is visible on ultrasound.,61.94,35.55,65.81,53.45,16
+test,I04,I,mass,A mass in the breast is visible on ultrasound.,57.18,37.04,60.74,48.8,21
+test,I05,I,lump,A lump in the breast is visible on ultrasound.,63.79,34.97,67.52,55.27,15
+test,I06,I,growth,A growth in the breast is visible on ultrasound.,64.93,32.51,68.86,55.5,12
+test,I07,I,nodule,A nodule in the breast is visible on ultrasound.,61.99,36.01,65.7,53.72,19
+test,I08,I,neoplasm,A neoplasm in the breast is visible on ultrasound.,66.99,32.36,70.94,57.83,13
+test,I09,I,abnormality,An abnormality in the breast is visible on ultrasound.,60.27,38.61,63.67,53.1,21
+val,A01,A,tumor,breast tumor,15.73,25.51,17.18,11.31,22
+val,A02,A,tumour,breast tumour,13.13,21.6,14.43,8.81,26
+val,A03,A,lesion,breast lesion,14.66,25.32,15.96,10.74,26
+val,A04,A,mass,breast mass,12.39,21.67,13.67,8.45,26
+val,A05,A,lump,breast lump,18.96,29.78,20.3,14.46,24
+val,A06,A,growth,breast growth,19.29,30.57,20.73,14.94,24
+val,A07,A,nodule,breast nodule,9.19,19.12,10.24,6.24,27
+val,A08,A,neoplasm,breast neoplasm,11.31,23.01,12.47,8.3,28
+val,A09,A,abnormality,breast abnormality,12.28,23.68,13.24,8.87,30
+val,B01,B,tumor,tumor in the breast,13.08,25.24,14.19,9.74,26
+val,B02,B,tumour,tumour in the breast,9.02,20.06,9.91,6.32,32
+val,B03,B,lesion,lesion in the breast,10.36,20.14,11.64,7.02,25
+val,B04,B,mass,mass in the breast,10.69,21.12,11.84,7.41,29
+val,B05,B,lump,lump in the breast,17.04,28.84,18.37,13.15,25
+val,B06,B,growth,growth in the breast,21.03,30.85,22.54,16.17,21
+val,B07,B,nodule,nodule in the breast,9.49,19.71,10.58,6.48,30
+val,B08,B,neoplasm,neoplasm in the breast,10.12,22.47,11.1,7.55,29
+val,B09,B,abnormality,abnormality in the breast,7.51,17.66,8.43,5.18,29
+val,C01,C,tumor,breast tumor in an image,17.16,28.52,18.5,13.13,23
+val,C02,C,tumour,breast tumour in an image,11.04,20.28,12.33,7.48,25
+val,C03,C,lesion,breast lesion in an image,12.58,22.19,13.84,8.63,29
+val,C04,C,mass,breast mass in an image,15.98,25.92,17.25,11.6,26
+val,C05,C,lump,breast lump in an image,14.16,25.27,15.42,10.26,26
+val,C06,C,growth,breast growth in an image,18.14,29.74,19.59,14.02,23
+val,C07,C,nodule,breast nodule in an image,11.76,21.79,13.3,8.11,28
+val,C08,C,neoplasm,breast neoplasm in an image,12.04,23.24,13.32,8.71,24
+val,C09,C,abnormality,breast abnormality in an image,14.85,27.13,15.94,11.27,30
+val,D01,D,tumor,breast tumor in an ultrasound image,9.91,17.68,11.3,6.4,24
+val,D02,D,tumour,breast tumour in an ultrasound image,10.58,20.74,11.9,7.38,28
+val,D03,D,lesion,breast lesion in an ultrasound image,9.11,16.23,10.2,5.65,28
+val,D04,D,mass,breast mass in an ultrasound image,12.62,22.81,13.81,8.91,25
+val,D05,D,lump,breast lump in an ultrasound image,9.19,20.29,10.17,6.41,30
+val,D06,D,growth,breast growth in an ultrasound image,15.37,26.11,16.6,11.23,25
+val,D07,D,nodule,breast nodule in an ultrasound image,6.77,16.06,7.75,4.49,31
+val,D08,D,neoplasm,breast neoplasm in an ultrasound image,7.38,18.73,8.25,5.33,31
+val,D09,D,abnormality,breast abnormality in an ultrasound image,11.12,22.58,12.23,8.06,28
+val,E01,E,tumor,An image showing a tumor in the breast.,14.72,25.6,15.91,10.78,25
+val,E02,E,tumour,An image showing a tumour in the breast.,12.08,20.82,13.34,8.12,25
+val,E03,E,lesion,An image showing a lesion in the breast.,12.74,22.97,13.96,8.96,25
+val,E04,E,mass,An image showing a mass in the breast.,14.86,26.31,15.94,11.04,27
+val,E05,E,lump,An image showing a lump in the breast.,14.78,25.95,16.09,10.88,26
+val,E06,E,growth,An image showing a growth in the breast.,16.46,27.52,17.6,12.29,24
+val,E07,E,nodule,An image showing a nodule in the breast.,10.38,21.24,11.42,7.37,28
+val,E08,E,neoplasm,An image showing a neoplasm in the breast.,16.83,28.47,18.12,12.98,23
+val,E09,E,abnormality,An image showing an abnormality in the breast.,11.02,20.11,12.16,7.36,29
+val,F01,F,tumor,An ultrasound image showing a tumor in the breast.,11.05,20.07,12.07,7.34,29
+val,F02,F,tumour,An ultrasound image showing a tumour in the breast.,7.45,14.05,8.5,4.5,30
+val,F03,F,lesion,An ultrasound image showing a lesion in the breast.,9.13,18.17,10.33,6.04,29
+val,F04,F,mass,An ultrasound image showing a mass in the breast.,9.15,18.42,10.33,6.07,28
+val,F05,F,lump,An ultrasound image showing a lump in the breast.,7.29,16.57,8.26,4.82,30
+val,F06,F,growth,An ultrasound image showing a growth in the breast.,10.51,21.33,11.62,7.46,26
+val,F07,F,nodule,An ultrasound image showing a nodule in the breast.,11.42,24.43,12.68,8.64,29
+val,F08,F,neoplasm,An ultrasound image showing a neoplasm in the breast.,9.3,18.42,10.27,6.27,27
+val,F09,F,abnormality,An ultrasound image showing an abnormality in the breast.,10.02,21.38,11.18,7.1,30
+val,G01,G,tumor,An ultrasound image showing a breast tumor.,11.51,19.03,12.67,7.47,27
+val,G02,G,tumour,An ultrasound image showing a breast tumour.,8.05,13.88,9.19,4.81,26
+val,G03,G,lesion,An ultrasound image showing a breast lesion.,10.07,20.94,11.34,7.07,27
+val,G04,G,mass,An ultrasound image showing a breast mass.,9.56,18.37,10.54,6.25,29
+val,G05,G,lump,An ultrasound image showing a breast lump.,10.95,21.83,12.07,7.74,28
+val,G06,G,growth,An ultrasound image showing a breast growth.,8.81,16.2,9.85,5.48,27
+val,G07,G,nodule,An ultrasound image showing a breast nodule.,9.09,19.5,10.39,6.31,29
+val,G08,G,neoplasm,An ultrasound image showing a breast neoplasm.,7.28,13.08,8.3,4.32,28
+val,G09,G,abnormality,An ultrasound image showing a breast abnormality.,8.64,18.63,9.61,5.82,30
+val,H01,H,tumor,A sonographic image showing a tumor in the breast.,9.73,17.09,10.97,6.11,28
+val,H02,H,tumour,A sonographic image showing a tumour in the breast.,7.33,14.74,8.36,4.51,31
+val,H03,H,lesion,A sonographic image showing a lesion in the breast.,8.07,18.11,9.05,5.47,30
+val,H04,H,mass,A sonographic image showing a mass in the breast.,10.21,20.0,11.44,6.92,27
+val,H05,H,lump,A sonographic image showing a lump in the breast.,7.94,18.17,8.97,5.43,28
+val,H06,H,growth,A sonographic image showing a growth in the breast.,13.49,25.32,14.8,10.0,25
+val,H07,H,nodule,A sonographic image showing a nodule in the breast.,11.16,24.95,12.36,8.71,29
+val,H08,H,neoplasm,A sonographic image showing a neoplasm in the breast.,12.79,24.35,13.81,9.43,28
+val,H09,H,abnormality,A sonographic image showing an abnormality in the breast.,6.01,16.97,6.82,4.22,32
+val,I01,I,tumor,A tumor in the breast is visible on ultrasound.,8.18,16.48,9.15,5.26,31
+val,I02,I,tumour,A tumour in the breast is visible on ultrasound.,7.85,15.8,9.0,4.96,31
+val,I03,I,lesion,A lesion in the breast is visible on ultrasound.,7.89,16.43,9.05,5.14,29
+val,I04,I,mass,A mass in the breast is visible on ultrasound.,8.26,18.04,9.44,5.57,27
+val,I05,I,lump,A lump in the breast is visible on ultrasound.,7.4,17.06,8.46,4.96,29
+val,I06,I,growth,A growth in the breast is visible on ultrasound.,13.72,25.56,14.87,10.25,28
+val,I07,I,nodule,A nodule in the breast is visible on ultrasound.,13.42,26.88,14.98,10.47,27
+val,I08,I,neoplasm,A neoplasm in the breast is visible on ultrasound.,9.59,20.04,10.69,6.77,28
+val,I09,I,abnormality,An abnormality in the breast is visible on ultrasound.,8.74,18.35,9.75,5.83,28
