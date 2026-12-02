@@ -1,0 +1,19 @@
+numpy==1.23.5
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+scikit-image==0.24.0
+opencv-python==4.11.0.86
+transformers==4.35.2
+tokenizers==0.15.2
+huggingface-hub==0.25.2
+matplotlib==3.9.4
+grad-cam==1.4.6
+SimpleITK==2.5.3
+gdown==5.2.0
+setuptools<81
+wheel
+Cython==0.29.37
+# The notebook builds this exact PyPI release after regenerating its Cython wrappers.
+# Use the notebook installation cell; direct installation may fail on Python 3.10.
+pydensecrf==1.0rc3
