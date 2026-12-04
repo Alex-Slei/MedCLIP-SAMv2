@@ -17,8 +17,7 @@ Due to the many requests we received for releasing the BiomedCLIP fine-tuning co
 
 ELEC-6661 final project by Alexandre Sleiman (40356431) and Chowdhury Zahirul Islam Arnob (40293633).
 
-This is our fork of [MedCLIP-SAMv2](https://github.com/IMPACT-L/MedCLIP-SAMv2). We test how the zero-shot breast tumor segmentation changes when the text prompt is worded differently, using 81 prompts and the authors' pipeline unchanged. Results and discussion are in the Colab notebook: [link here]
-
+This is our fork of [MedCLIP-SAMv2](https://github.com/IMPACT-L/MedCLIP-SAMv2). We test how the zero-shot breast tumor segmentation changes when the text prompt is worded differently, using 81 prompts and the authors' pipeline unchanged. Results and discussion are in the [Colab notebook](https://colab.research.google.com/drive/1fYAzcdSkMZXpJigbog4VIrNTgsfEhEj8).
 Below is how to reproduce our experiments. The authors' original README is further down.
 
 ## 1. Setup
