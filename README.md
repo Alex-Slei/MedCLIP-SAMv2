@@ -13,6 +13,78 @@
 ## Updates
 Due to the many requests we received for releasing the BiomedCLIP fine-tuning code, we have updated the repo and added the necessary code to do so. Follow the steps [here](#how-to-run)
 
+# Prompt Sensitivity in MedCLIP-SAMv2
+
+ELEC-6661 final project by Alexandre Sleiman (40356431) and Chowdhury Zahirul Islam Arnob (40293633).
+
+This is our fork of [MedCLIP-SAMv2](https://github.com/IMPACT-L/MedCLIP-SAMv2). We test how the zero-shot breast tumor segmentation changes when the text prompt is worded differently, using 81 prompts and the authors' pipeline unchanged. Results and discussion are in the Colab notebook: [link here]
+
+Below is how to reproduce our experiments. The authors' original README is further down.
+
+## 1. Setup
+
+We ran everything in WSL2 (Ubuntu 22.04) on an RTX 4060 laptop GPU. The exact package versions we had are in `environment_freeze.txt`.
+
+```bash
+git clone https://github.com/Alex-Slei/MedCLIP-SAMv2.git
+cd MedCLIP-SAMv2
+conda create -n medclipsamv2 python=3.10 -y
+conda activate medclipsamv2
+pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu118
+pip install "numpy==1.23.5" "transformers==4.35.2" "open_clip_torch==2.23.0" "grad_cam==1.4.6" ttach opencv-python scikit-image scikit-learn pandas matplotlib SimpleITK tqdm ftfy regex kornia requests scipy gdown
+pip install "cython<3.0"
+pip install --no-build-isolation git+https://github.com/lucasb-eyer/pydensecrf.git
+cd segment-anything && pip install -e . && cd ..
+```
+
+## 2. Download the models and data
+
+These are the same files linked in the original README.
+
+```bash
+mkdir -p segment-anything/sam_checkpoints
+wget -P segment-anything/sam_checkpoints https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
+gdown 1jjnZabUlc9_gpcP0d2nz_GNS-EGX0lq5 -O saliency_maps/model/pytorch_model.bin
+gdown 1uYtyg3rClE-XXPNuEz7s6gYq2p48Z08p -O segmentation_data.zip
+unzip -q segmentation_data.zip "data/breast_tumors/*"
+```
+
+## 3. Check the setup
+
+Run the authors' original prompts first. It takes about 7 minutes and should print a Dice of 0.8227.
+
+```bash
+bash experiments/run_prompt.sh saliency_maps/text_prompts/breast_tumors_testing.json baseline test
+```
+
+## 4. Run all 81 prompts
+
+The prompts are listed in `experiments/prompt_library.csv`, and `experiments/prompts/` already has one JSON file per prompt. This took us about 4 hours for validation and 9.5 hours for test.
+
+```bash
+bash experiments/run_all.sh val
+bash experiments/run_all.sh test
+```
+
+Each prompt's outputs and per-image scores go to `outputs/<split>/<prompt_id>/`. If the run stops partway, run the same command again and it skips the prompts that already finished.
+
+## 5. Collect the scores and make the tables
+
+```bash
+python -c "
+import pandas as pd, glob, os
+for s in ['val', 'test']:
+    files = sorted(glob.glob(f'outputs/{s}/*/scores.csv'))
+    df = pd.concat([pd.read_csv(f).assign(prompt_id=os.path.basename(os.path.dirname(f))) for f in files])
+    df.to_csv(f'results/{s}_scores.csv', index=False)
+"
+python experiments/analyze.py
+```
+
+The summary tables are written to `results/analysis/`. Our own scores from these runs are already saved in `results/`, so you can also skip steps 3 and 4 and just run `python experiments/analyze.py`.
+
+---
+
 ## Overview
 
 _**Abstract:** Segmentation of anatomical structures and pathological regions in medical images is essential for modern clinical diagnosis, disease research, and treatment planning. While significant advancements have been made in deep learning-based segmentation techniques, many of these methods still suffer from limitations in data efficiency, generalizability, and interactivity. As a result, developing precise segmentation methods that require fewer labeled datasets remains a critical challenge in medical image analysis. Recently, the introduction of foundation models like CLIP and Segment-Anything-Model (SAM), with robust cross-domain representations, has paved the way for interactive and universal image segmentation. However, further exploration of these models for data-efficient segmentation in medical imaging is still needed and highly relevant. In this paper, we introduce MedCLIP-SAMv2, a novel framework that integrates the CLIP and SAM models to perform segmentation on clinical scans using text prompts, in both zero-shot and weakly supervised settings. Our approach includes fine-tuning the BiomedCLIP model with a new Decoupled Hard Negative Noise Contrastive Estimation (DHN-NCE) loss, and leveraging the Multi-modal Information Bottleneck (M2IB) to create visual prompts for generating segmentation masks from SAM in the zero-shot setting. We also investigate using zero-shot segmentation labels within a weakly supervised paradigm to enhance segmentation quality further. Extensive testing across four diverse segmentation tasks and medical imaging modalities (breast tumor ultrasound, brain tumor MRI, lung X-ray, and lung CT) demonstrates the high accuracy of our proposed framework._
